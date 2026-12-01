@@ -1,7 +1,7 @@
 # Haifa Court Management System
 
 A JavaFX desktop application designed to manage court operations, legal personnel, cases, departments, and court hearings.
-Developed in 2025 as an academic project during my B.Sc. in Information Systems at the University of Haifa.
+Developed independently in 2025 as an individual academic project during my B.Sc. in Information Systems at the University of Haifa.
 
 ## Features
 
@@ -53,4 +53,10 @@ Developed in 2025 as an academic project during my B.Sc. in Information Systems 
 3. Configure the JavaFX SDK and required libraries.
 4. Configure the JavaFX VM arguments.
 5. Run the main application class.
+
+## Personal Contribution
+
+Independently designed and developed the entire application, including system architecture, business logic, graphical user interfaces, data persistence, and role-based access control.
+
+Applied object-oriented programming principles and the MVC architectural pattern to create a structured and maintainable application.
 
